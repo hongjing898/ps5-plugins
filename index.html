@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PS5 插件源 · 公网聚合版</title>
+<style>
+:root{color-scheme:light dark;--bg:#f5f6f8;--card:#fff;--txt:#1c1f24;--sub:#5b6472;--line:#e3e6eb;--acc:#2563eb;--acc2:#0f766e;--mono:ui-monospace,Consolas,monospace}
+@media(prefers-color-scheme:dark){:root{--bg:#111418;--card:#1a1f26;--txt:#e8ebf0;--sub:#9aa4b2;--line:#2b323c;--acc:#60a5fa;--acc2:#2dd4bf}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.55 system-ui,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:24px 18px 60px}
+header{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+h1{margin:0 0 6px;font-size:22px} .sub{color:var(--sub);font-size:13px;margin:0 0 14px}
+.urlbar{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0} .urlbar input{flex:1 1 380px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--txt);font-family:var(--mono);font-size:13px}
+button,.dl,.src{cursor:pointer;border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:13px;background:var(--card);color:var(--txt);text-decoration:none}
+button:hover,.dl:hover,.src:hover{border-color:var(--acc)} .dl{background:var(--acc);color:#fff;border-color:var(--acc)}
+.tip{font-size:13px;color:var(--sub)} code{font-family:var(--mono);background:var(--bg);padding:1px 5px;border-radius:5px;border:1px solid var(--line)}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0} nav a{text-decoration:none;color:var(--txt);border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 12px;font-size:13px}
+#q{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--txt);font-size:14px;margin-bottom:6px}
+.cat h2{font-size:17px;margin:24px 0 10px;display:flex;align-items:center;gap:8px} .cnt{font-size:12px;color:var(--sub);font-weight:400}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 13px;display:flex;flex-direction:column;gap:7px}
+.top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start} .name{font-weight:650;font-size:14.5px}
+.badge{font-size:11px;padding:2px 7px;border-radius:999px;white-space:nowrap;border:1px solid var(--line)} .b-fk{background:#fef3c7;color:#92400e} .b-zh{background:#fce7f3;color:#9d174d} .b-up{background:#e0f2fe;color:#075985}
+@media(prefers-color-scheme:dark){.b-fk{background:#3b2f12;color:#fcd34d}.b-zh{background:#3b1631;color:#f9a8d4}.b-up{background:#12324a;color:#7dd3fc}}
+.meta{display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--sub)} .desc{margin:0;font-size:13.2px;color:var(--txt)}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto} .hash{font-family:var(--mono);font-size:10.5px;color:var(--sub);word-break:break-all}
+footer{margin-top:30px;font-size:12.5px;color:var(--sub)} ul{font-size:13px}
+</style></head><body><div class="wrap">
+<header>
+<h1>PS5 插件源 · 公网聚合版 <small style="font-weight:400;color:var(--sub);font-size:13px">GitHub Pages</small></h1>
+<p class="sub">PS5 折腾用 payload / 插件 / 汉化聚合索引，下载直链全部指向各上游 GitHub Release；2027-01-01 21:43:36 生成 · 28 个条目</p>
+<div class="urlbar"><input id="repoUrl" readonly value="https://hongjing898.github.io/ps5-plugins/repo.json"><button onclick="cp('repoUrl',this)">复制 repo.json 地址</button></div>
+<div style="margin-top:12px;border:2px solid var(--acc2);border-radius:14px;padding:14px 16px;background:rgba(45,212,191,.08)">
+<b style="color:var(--acc2)">🌐 先越狱，再来装插件</b> — 14.00–14.42 固件推荐用本列表里的
+<b>【加载器】ElNino Autoloader</b>（先在一台已越狱的 PS5 上安装一次，之后主屏图标一键离线越狱）；或参考列表中各条目说明。第一次越狱请参考 kstuff / etaHEN 条目描述里的步骤。
+</div>
+<p class="tip">PS5 用法：PS5 Payload Manager（pldmgr） → <b>Settings → Manage Sources → Add Source</b> → 粘贴上面的地址；或直接把下面任一文件的直链粘进 payload 发送器。</p>
+</header>
+<nav><a href="#cat-cn">中文 · 汉化/本地化</a><a href="#cat-kernel">Kernel Exploit · 内核/FPKG</a><a href="#cat-hen">HEN · 工具箱</a><a href="#cat-loader">Loader · 加载器/管理器</a><a href="#cat-mount">Mount · 挂载/网络</a><a href="#cat-plugin">Plugin · 插件/优化</a><a href="#pc">PC 工具</a></nav>
+<input id="q" placeholder="搜索插件名 / 英文 id / 关键词（如 kstuff、14.42、中文、FPKG）...">
+<div id="list"><section class="cat" id="cat-cn"><h2>中文 · 汉化/本地化<span class="cnt">4</span></h2><div class="grid"><article class="card" data-text="【中文】ps5 14.00 简体中文 syslang（rainy-sunrise 实机验证版） syslang-1400-rainy 基于 owendswang syslang v0.4 的 14.00 实测构建：2026-12-20 在 ps5 14.00 日版锁区机（ja→zh-hans）实测通过，sha256 844f4f91…95d94。仓库只对 14.00 负责，其它固件未验证；与 owendswang 通用版二选一。 14.00（日版锁区机实测）">
+  <div class="top"><span class="name">【中文】PS5 14.00 简体中文 syslang（Rainy-sunrise 实机验证版）</span><span class="badge b-up">汉化精简</span></div>
+  <div class="meta"><span>v14.00-tested (252288 B)</span><span>14.00（日版锁区机实测）</span><span>246 KB</span><span>Rainy-sunrise（基于 owendswang v0.4）</span></div>
+  <p class="desc">基于 owendswang syslang v0.4 的 14.00 实测构建：2026-12-20 在 PS5 14.00 日版锁区机（ja→zh-Hans）实测通过，SHA256 844f4f91…95d94。仓库只对 14.00 负责，其它固件未验证；与 owendswang 通用版二选一。</p>
+  <div class="acts"><a class="dl" href="https://raw.githubusercontent.com/Rainy-sunrise/PS5-14.00-SysLang/main/build/syslang-zh-Hans.elf" download>下载 syslang-zh-Hans-1400-rainy.elf</a>
+  <button class="cp" data-url="https://raw.githubusercontent.com/Rainy-sunrise/PS5-14.00-SysLang/main/build/syslang-zh-Hans.elf">复制直链</button>
+  <a class="src" href="https://github.com/Rainy-sunrise/PS5-14.00-SysLang" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 844f4f912113a02e6c3dba4f7573c324aaa8b8ebf27fefdda33de8c44f995d94</div>
+</article><article class="card" data-text="【中文】系统语言→简体中文 syslang v0.4（owendswang） syslang-zh-hans 把 ps5 系统语言切换为简体中文并返回主界面；日版锁区机重启后需重新注入（放 autoload 即可）。 all（日版锁区机可用）">
+  <div class="top"><span class="name">【中文】系统语言→简体中文 syslang v0.4（owendswang）</span><span class="badge b-zh">汉化/中文</span></div>
+  <div class="meta"><span>v0.4</span><span>all（日版锁区机可用）</span><span>188 KB</span><span>owendswang</span></div>
+  <p class="desc">把 PS5 系统语言切换为简体中文并返回主界面；日版锁区机重启后需重新注入（放 autoload 即可）。</p>
+  <div class="acts"><a class="dl" href="https://github.com/owendswang/ps5-syslang/releases/download/v0.4/syslang-zh-Hans-v0.4.elf" download>下载 syslang-zh-Hans-v0.4.elf</a>
+  <button class="cp" data-url="https://github.com/owendswang/ps5-syslang/releases/download/v0.4/syslang-zh-Hans-v0.4.elf">复制直链</button>
+  <a class="src" href="https://github.com/owendswang/ps5-syslang/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 21a76d605cc8637b4d7f12e4cbccd3b1e5a0edbdc3e10be0579819d6f5fdc19d</div>
+</article><article class="card" data-text="【中文】ps5 web file manager v1.19（网页文件管理器，中文开发者） web-file-mgr 在电脑浏览器里直接管理 ps5 文件系统（上传/删除/重命名），网页界面为中文；v1.18 起支持 14.xx。 all（v1.18+ 支持 fw 14.xx）">
+  <div class="top"><span class="name">【中文】PS5 Web File Manager v1.19（网页文件管理器，中文开发者）</span><span class="badge b-zh">汉化/中文</span></div>
+  <div class="meta"><span>v1.19</span><span>all（v1.18+ 支持 FW 14.xx）</span><span>1.05 MB</span><span>owendswang</span></div>
+  <p class="desc">在电脑浏览器里直接管理 PS5 文件系统（上传/删除/重命名），网页界面为中文；v1.18 起支持 14.xx。</p>
+  <div class="acts"><a class="dl" href="https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/web-file-mgr-v1.19.elf" download>下载 web-file-mgr-v1.19.elf</a>
+  <button class="cp" data-url="https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/web-file-mgr-v1.19.elf">复制直链</button>
+  <a class="src" href="https://github.com/owendswang/ps5-web-file-manager/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c</div>
+</article><article class="card" data-text="【中文】web file manager 7-zip helper v1.19 wfm-7zip-helper 配合 web file manager 在 ps5 上解压/压缩文件的辅助 payload。 all">
+  <div class="top"><span class="name">【中文】Web File Manager 7-Zip Helper v1.19</span><span class="badge b-zh">汉化/中文</span></div>
+  <div class="meta"><span>v1.19</span><span>all</span><span>1.13 MB</span><span>owendswang</span></div>
+  <p class="desc">配合 Web File Manager 在 PS5 上解压/压缩文件的辅助 payload。</p>
+  <div class="acts"><a class="dl" href="https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/wfm-7zip-helper.elf" download>下载 wfm-7zip-helper.elf</a>
+  <button class="cp" data-url="https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/wfm-7zip-helper.elf">复制直链</button>
+  <a class="src" href="https://github.com/owendswang/ps5-web-file-manager/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e</div>
+</article></div></section><section class="cat" id="cat-kernel"><h2>Kernel Exploit · 内核/FPKG<span class="cnt">3</span></h2><div class="grid"><article class="card" data-text="【内核】elkerninostuff v0.2.0（14.00–14.42 精简 no-tf） elkerninostuff fenix46 维护的 kstuff-ng 14.xx 精简延续版（no-tf），仅 14.00–14.42。官方 v1.06 已并入其工作，与官方/p2k 二选一。 14.00–14.42">
+  <div class="top"><span class="name">【内核】ElKerninoStuff v0.2.0（14.00–14.42 精简 no-TF）</span><span class="badge b-fk">个人化/精简</span></div>
+  <div class="meta"><span>v0.2.0</span><span>14.00–14.42</span><span>2.03 MB</span><span>Fenix46</span></div>
+  <p class="desc">Fenix46 维护的 kstuff-ng 14.xx 精简延续版（no-TF），仅 14.00–14.42。官方 v1.06 已并入其工作，与官方/p2k 二选一。</p>
+  <div class="acts"><a class="dl" href="https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf" download>下载 ElKerninoStuff-v0.2.0-kstuff.elf</a>
+  <button class="cp" data-url="https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf">复制直链</button>
+  <a class="src" href="https://github.com/Fenix46/kstuff-ng-14.xx/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 07805360bf759b0761520ba1f90ba7e32347a8776b5739edc49318e1af162e68</div>
+</article><article class="card" data-text="【内核】kstuff-ng v1.06（14.00–14.42 官方） kstuff-ng-14xx 官方 kstuff-ng 的 14.xx 专用文件（14.00/14.10/14.20/14.22/14.23/14.40/14.42）。与 ≤13.60 的文件不通用，且不会自检固件版本。 14.00–14.42">
+  <div class="top"><span class="name">【内核】kstuff-ng v1.06（14.00–14.42 官方）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v1.06</span><span>14.00–14.42</span><span>2.07 MB</span><span>EchoStretch / mja00</span></div>
+  <p class="desc">官方 kstuff-ng 的 14.xx 专用文件（14.00/14.10/14.20/14.22/14.23/14.40/14.42）。与 ≤13.60 的文件不通用，且不会自检固件版本。</p>
+  <div class="acts"><a class="dl" href="https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf" download>下载 kstuff-ng-v1.06-kstuff-14xx.elf</a>
+  <button class="cp" data-url="https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf">复制直链</button>
+  <a class="src" href="https://github.com/EchoStretch/kstuff-ng/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002</div>
+</article><article class="card" data-text="【内核】kstuff-ng-p2k 1.06.5（全版本 1.00–14.42 推荐） kstuff-ng-p2k pharaoh2k 的个人化整合版：单文件运行时自动区分 1.00–13.60 / 14.00–14.42。1.06.5 新增：纯授权（0-user-file）加密 dlc 崩溃修复（ue5 游戏启动/dlc 段错误）、uel keyed fpkg、待机（rest mode）唤醒再加固。继承 1.06.1–4 全部改进：14.xx 加密 fpkg 可启动、缺失 dlc 许可自动后台修复、fpkg 启动/待机唤醒提速约 2 倍、aslr 关闭（0x400000，金手指兼容）、ssd 零日志。首选。 1.00–14.42">
+  <div class="top"><span class="name">【内核】kstuff-ng-p2k 1.06.5（全版本 1.00–14.42 推荐）</span><span class="badge b-fk">个人化/精简</span></div>
+  <div class="meta"><span>v1.06.5</span><span>1.00–14.42</span><span>2.15 MB</span><span>Pharaoh2k</span></div>
+  <p class="desc">Pharaoh2k 的个人化整合版：单文件运行时自动区分 1.00–13.60 / 14.00–14.42。1.06.5 新增：纯授权（0-user-file）加密 DLC 崩溃修复（UE5 游戏启动/DLC 段错误）、UEL keyed FPKG、待机（Rest Mode）唤醒再加固。继承 1.06.1–4 全部改进：14.xx 加密 FPKG 可启动、缺失 DLC 许可自动后台修复、FPKG 启动/待机唤醒提速约 2 倍、ASLR 关闭（0x400000，金手指兼容）、SSD 零日志。首选。</p>
+  <div class="acts"><a class="dl" href="https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.5/kstuff-ng-p2k-1.06.5.elf" download>下载 kstuff-ng-p2k-1.06.5.elf</a>
+  <button class="cp" data-url="https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.5/kstuff-ng-p2k-1.06.5.elf">复制直链</button>
+  <a class="src" href="https://github.com/Pharaoh2k/kstuff-ng-p2k/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 525a4442100db8cf5ff9b1b32470554d205b5510a7243d945cffb85f3282281b</div>
+</article></div></section><section class="cat" id="cat-hen"><h2>HEN · 工具箱<span class="cnt">1</span></h2><div class="grid"><article class="card" data-text="【工具箱】etahen 3.0b（14.00–14.42 官方 beta） etahen-30b 官方 aio payload：toolbox（设置内）、ftp(1337)、elf 加载器(9021)、direct package installer；内置 kstuff-ng-p2k 1.06.4（仅 14.00–14.42 生效，≤13.60 会跳过）。beta：先备份存档、勿用待机/休眠。 14.00–14.42">
+  <div class="top"><span class="name">【工具箱】etaHEN 3.0B（14.00–14.42 官方 Beta）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v3.0B</span><span>14.00–14.42</span><span>4.66 MB</span><span>etaHEN</span></div>
+  <p class="desc">官方 AIO payload：Toolbox（设置内）、FTP(1337)、ELF 加载器(9021)、Direct Package Installer；内置 kstuff-ng-p2k 1.06.4（仅 14.00–14.42 生效，≤13.60 会跳过）。Beta：先备份存档、勿用待机/休眠。</p>
+  <div class="acts"><a class="dl" href="https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf" download>下载 etaHEN-3.0B.elf</a>
+  <button class="cp" data-url="https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf">复制直链</button>
+  <a class="src" href="https://github.com/etaHEN/etaHEN/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 30494fec48ce597016ee6b5dfb1d325d55aab5e0b93d0aa7d186a8a19923010d</div>
+</article></div></section><section class="cat" id="cat-loader"><h2>Loader · 加载器/管理器<span class="cnt">3</span></h2><div class="grid"><article class="card" data-text="【加载器】elfldr v0.28（9021 首跳加载器） elfldr 官方 elf 加载器，监听 tcp 9021；ps5 接收 payload / payload manager 的底座。 all">
+  <div class="top"><span class="name">【加载器】elfldr v0.28（9021 首跳加载器）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v0.28</span><span>all</span><span>385 KB</span><span>ps5-payload-dev</span></div>
+  <p class="desc">官方 ELF 加载器，监听 TCP 9021；PS5 接收 payload / Payload Manager 的底座。</p>
+  <div class="acts"><a class="dl" href="https://github.com/ps5-payload-dev/elfldr/releases/download/v0.28/elfldr-ps5.elf" download>下载 elfldr-ps5.elf</a>
+  <button class="cp" data-url="https://github.com/ps5-payload-dev/elfldr/releases/download/v0.28/elfldr-ps5.elf">复制直链</button>
+  <a class="src" href="https://github.com/ps5-payload-dev/elfldr/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458</div>
+</article><article class="card" data-text="【加载器】elnino autoloader v1.0.8（14.00–14.42 主屏自动越狱） elnino-autoloader 注入一次装到主屏：之后开机点 elnino 图标即全自动越狱（webkit+内核，appcache 离线缓存，无需 dns/路由器）。v1.0.7 起 2 秒级快速启动（boot.fast 并行加载），v1.0.8 进一步加大 donor 内存池（256 页）并修复 gpuwait 换算，成功率与速度双提升。路由器 ps5block 注入成功后 20 秒也会自动推送安装，两条路任选其一。 14.00–14.42">
+  <div class="top"><span class="name">【加载器】ElNino Autoloader v1.0.8（14.00–14.42 主屏自动越狱）</span><span class="badge b-fk">个人化/精简</span></div>
+  <div class="meta"><span>velnino-v1.0.8</span><span>14.00–14.42</span><span>2.56 MB</span><span>eymenhuda / itsPLK / BreadJS</span></div>
+  <p class="desc">注入一次装到主屏：之后开机点 ElNino 图标即全自动越狱（webkit+内核，AppCache 离线缓存，无需 DNS/路由器）。v1.0.7 起 2 秒级快速启动（boot.fast 并行加载），v1.0.8 进一步加大 donor 内存池（256 页）并修复 gpuwait 换算，成功率与速度双提升。路由器 ps5block 注入成功后 20 秒也会自动推送安装，两条路任选其一。</p>
+  <div class="acts"><a class="dl" href="https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.8/eymenhuda-elninoautoloader.elf" download>下载 eymenhuda-elninoautoloader.elf</a>
+  <button class="cp" data-url="https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.8/eymenhuda-elninoautoloader.elf">复制直链</button>
+  <a class="src" href="https://github.com/eymenhuda/elnino-autoloader/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 040af33f27016ddb3806b93dc70aaa7d64ff3d4b1d8e77122a06902c3e5ff157</div>
+</article><article class="card" data-text="【加载器】ps5 payload manager v0.6.7（网页管理器 / 支持本源自定义源） pldmgr 网页版 payload 管理器：管理/导入/自动加载 payload、收藏与进程管理，支持自定义 repo.json 源，界面含简体中文。推荐把它作为 9021 之后的常驻管理器。 all">
+  <div class="top"><span class="name">【加载器】PS5 Payload Manager v0.6.7（网页管理器 / 支持本源自定义源）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v0.6.7</span><span>all</span><span>2.71 MB</span><span>itsPLK</span></div>
+  <p class="desc">网页版 payload 管理器：管理/导入/自动加载 payload、收藏与进程管理，支持自定义 repo.json 源，界面含简体中文。推荐把它作为 9021 之后的常驻管理器。</p>
+  <div class="acts"><a class="dl" href="https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.7/pldmgr_v0.6.7.elf" download>下载 pldmgr_v0.6.7.elf</a>
+  <button class="cp" data-url="https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.7/pldmgr_v0.6.7.elf">复制直链</button>
+  <a class="src" href="https://github.com/itsPLK/ps5-payload-manager/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb</div>
+</article></div></section><section class="cat" id="cat-mount"><h2>Mount · 挂载/网络<span class="cnt">4</span></h2><div class="grid"><article class="card" data-text="【挂载】ftpsrv v0.23（ftp 服务器） ftpsrv ps5/ps4 ftp 服务器（默认监听 2121），传文件、读 autoload.txt；也可 ssh 免密。 all">
+  <div class="top"><span class="name">【挂载】ftpsrv v0.23（FTP 服务器）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v0.23</span><span>all</span><span>188 KB</span><span>ps5-payload-dev</span></div>
+  <p class="desc">PS5/PS4 FTP 服务器（默认监听 2121），传文件、读 autoload.txt；也可 ssh 免密。</p>
+  <div class="acts"><a class="dl" href="https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf" download>下载 ftpsrv-ps5.elf</a>
+  <button class="cp" data-url="https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf">复制直链</button>
+  <a class="src" href="https://github.com/ps5-payload-dev/ftpsrv/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9</div>
+</article><article class="card" data-text="【挂载】nanodns 0.4a（dns 拦截 / 防更新） nanodns ps5 dns 代理 payload：按域名掩码屏蔽 playstation 更新/联网域名并转发其余解析，配置文件 /data/nanodns/nanodns.ini。 all (ps4/ps5)">
+  <div class="top"><span class="name">【挂载】nanoDNS 0.4a（DNS 拦截 / 防更新）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v0.4a</span><span>all (PS4/PS5)</span><span>129 KB</span><span>drakmor</span></div>
+  <p class="desc">PS5 DNS 代理 payload：按域名掩码屏蔽 PlayStation 更新/联网域名并转发其余解析，配置文件 /data/nanodns/nanodns.ini。</p>
+  <div class="acts"><a class="dl" href="https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf" download>下载 nanodns.elf</a>
+  <button class="cp" data-url="https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf">复制直链</button>
+  <a class="src" href="https://github.com/drakmor/nanoDNS/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464</div>
+</article><article class="card" data-text="【挂载】shadowmountplus 1.7beta14a（自动挂载/安装） shadowmountplus 自动挂载/安装 ffpkg/exfat 等游戏镜像与自制程序到主界面，支持 smb2/3、本地/usb/smb 批量安装（base→update→dlc）；启动顺序 kstuff → smp → nanodns → ftpsrv。 all (需要 kstuff-lite v1.05+)">
+  <div class="top"><span class="name">【挂载】ShadowMountPlus 1.7beta14a（自动挂载/安装）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v1.7beta14a</span><span>all (需要 kstuff-lite v1.05+)</span><span>3.50 MB</span><span>drakmor</span></div>
+  <p class="desc">自动挂载/安装 ffpkg/exfat 等游戏镜像与自制程序到主界面，支持 SMB2/3、本地/USB/SMB 批量安装（base→update→DLC）；启动顺序 kstuff → SMP → nanoDNS → ftpsrv。</p>
+  <div class="acts"><a class="dl" href="https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta14a/ShadowMountPlus_1.7beta14a.zip" download>下载 shadowmountplus.elf</a>
+  <button class="cp" data-url="https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta14a/ShadowMountPlus_1.7beta14a.zip">复制直链</button>
+  <a class="src" href="https://github.com/drakmor/ShadowMountPlus/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 5972bb863c056cbc8f01631386c091057dfdf00f0fdef2f18d8953672cec5808</div>
+</article><article class="card" data-text="【挂载】shadowmountplus 14.23 分支（14.00–14.42 特化） shadowmountplus-14xx fenix46 为 14.xx 特化的 shadowmountplus：补齐 14.00–14.42 的 sceshellcore 偏移表、vmspace pmap 查找与模块文件名大小写修复；需 kstuff-lite v1.07+（14.xx 一般用 kstuff-ng/p2k）。与官方 1.7beta14a 二选一。 14.00 / 14.10 / 14.20 / 14.22 / 14.23 / 14.40 / 14.42">
+  <div class="top"><span class="name">【挂载】ShadowMountPlus 14.23 分支（14.00–14.42 特化）</span><span class="badge b-fk">个人化/精简</span></div>
+  <div class="meta"><span>v1.7beta11-14.23.2</span><span>14.00 / 14.10 / 14.20 / 14.22 / 14.23 / 14.40 / 14.42</span><span>3.45 MB</span><span>Fenix46（基于 drakmor）</span></div>
+  <p class="desc">Fenix46 为 14.xx 特化的 ShadowMountPlus：补齐 14.00–14.42 的 SceShellCore 偏移表、vmspace pmap 查找与模块文件名大小写修复；需 kstuff-lite v1.07+（14.xx 一般用 kstuff-ng/p2k）。与官方 1.7beta14a 二选一。</p>
+  <div class="acts"><a class="dl" href="https://github.com/Fenix46/ShadowMountPlus-14.23/releases/download/1.7beta11-14.23.2/shadowmountplus.elf" download>下载 shadowmountplus-14.23.elf</a>
+  <button class="cp" data-url="https://github.com/Fenix46/ShadowMountPlus-14.23/releases/download/1.7beta11-14.23.2/shadowmountplus.elf">复制直链</button>
+  <a class="src" href="https://github.com/Fenix46/ShadowMountPlus-14.23/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 daa33717855bfb01d3ba25142472e7840c1c6e56946015364bb8b107e210c63e</div>
+</article></div></section><section class="cat" id="cat-plugin"><h2>Plugin · 插件/优化<span class="cnt">13</span></h2><div class="grid"><article class="card" data-text="【插件】autokstuff v1.6（运行自制游戏时自动暂停 kstuff） autokstuff 运行 homebrew 游戏时自动暂停 kstuff，兼容需要独占内核状态的 homebrew。 homebrew">
+  <div class="top"><span class="name">【插件】autokstuff v1.6（运行自制游戏时自动暂停 kstuff）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v1.6</span><span>homebrew</span><span>189 KB</span><span>sunnyqeen</span></div>
+  <p class="desc">运行 homebrew 游戏时自动暂停 kstuff，兼容需要独占内核状态的 homebrew。</p>
+  <div class="acts"><a class="dl" href="https://github.com/sunnyqeen/autokstuff/releases/download/v1.6/autokstuff.elf" download>下载 autokstuff.elf</a>
+  <button class="cp" data-url="https://github.com/sunnyqeen/autokstuff/releases/download/v1.6/autokstuff.elf">复制直链</button>
+  <a class="src" href="https://github.com/sunnyqeen/autokstuff/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 9001f4402e35def0c0e536438431f872aa266fd5d39f7b8ff10d7ca0126922cb</div>
+</article><article class="card" data-text="【插件】bluev 0.5.0（蓝牙音频输出） bluev 让 ps5 声音通过蓝牙音箱/耳机输出（自制插件）。 homebrew">
+  <div class="top"><span class="name">【插件】BlueV 0.5.0（蓝牙音频输出）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v0.5.0</span><span>homebrew</span><span>930 KB</span><span>0xZ3n0x</span></div>
+  <p class="desc">让 PS5 声音通过蓝牙音箱/耳机输出（自制插件）。</p>
+  <div class="acts"><a class="dl" href="https://github.com/0xZ3n0x/BlueV/releases/download/v0.5.0/bluev.elf" download>下载 bluev.elf</a>
+  <button class="cp" data-url="https://github.com/0xZ3n0x/BlueV/releases/download/v0.5.0/bluev.elf">复制直链</button>
+  <a class="src" href="https://github.com/0xZ3n0x/BlueV/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8</div>
+</article><article class="card" data-text="【插件】common fps for ps5 v1.2.6（独立 elf 版） common-fps-elf 同一 fps 悬浮窗插件的独立 elf 版（不依赖 etahen 插件菜单）。 homebrew">
+  <div class="top"><span class="name">【插件】Common FPS for PS5 v1.2.6（独立 ELF 版）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v1.2.6</span><span>homebrew</span><span>1.26 MB</span><span>porhe911</span></div>
+  <p class="desc">同一 FPS 悬浮窗插件的独立 ELF 版（不依赖 etaHEN 插件菜单）。</p>
+  <div class="acts"><a class="dl" href="https://github.com/porhe911/Common-FPS-for-PS5/releases/download/v1.2.6/Common_FPS_PS5_v1.2.6.elf" download>下载 Common_FPS_PS5_v1.2.6.elf</a>
+  <button class="cp" data-url="https://github.com/porhe911/Common-FPS-for-PS5/releases/download/v1.2.6/Common_FPS_PS5_v1.2.6.elf">复制直链</button>
+  <a class="src" href="https://github.com/porhe911/Common-FPS-for-PS5/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 9b647d6f38d395beaf613c1311d41bda72216cfc381fb17ec62ed4b6943eef5a</div>
+</article><article class="card" data-text="【插件】fgng（gta vi 帧生成官方线 30→60/120，支持到 14.42） fgng vicefx 上游 swordpdf 的官方正统续作（ps5-mvfg → fgng）：gta vi 帧生成 30→60、40→120、60→120，motion + fsr3 双引擎，游戏内菜单或手机 web 调整。支持游戏 01.002.001/01.003.001（ppsa38500/ppsa01547），只占 512mib 显存。注意：①不可与 vicefx 同一次注入里加载，二选一；②发送前关闭游戏；③隐私：默认在关闭游戏后自动向开发者频道上传 report.zip（含主机型号/固件/设置/日志，不含账号），可在设置里关闭。 ps5 / ps5 pro，固件最高 14.42（1.0.1 修复 14.20–14.42 启动）">
+  <div class="top"><span class="name">【插件】FGNG（GTA VI 帧生成官方线 30→60/120，支持到 14.42）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v1.0.1</span><span>PS5 / PS5 Pro，固件最高 14.42（1.0.1 修复 14.20–14.42 启动）</span><span>2.11 MB</span><span>Swordpdf</span></div>
+  <p class="desc">ViceFX 上游 Swordpdf 的官方正统续作（ps5-mvfg → FGNG）：GTA VI 帧生成 30→60、40→120、60→120，MOTION + FSR3 双引擎，游戏内菜单或手机 Web 调整。支持游戏 01.002.001/01.003.001（PPSA38500/PPSA01547），只占 512MiB 显存。注意：①不可与 ViceFX 同一次注入里加载，二选一；②发送前关闭游戏；③隐私：默认在关闭游戏后自动向开发者频道上传 report.zip（含主机型号/固件/设置/日志，不含账号），可在设置里关闭。</p>
+  <div class="acts"><a class="dl" href="https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf" download>下载 ps5-fg-ng.elf</a>
+  <button class="cp" data-url="https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf">复制直链</button>
+  <a class="src" href="https://github.com/Swordpdf/ps5-fgng/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22</div>
+</article><article class="card" data-text="【插件】fgng lsfg4 版（30→120，4k 输出专用） fgng-lsfg4 fgng 的 lsfg 4.0 变体：游戏锁 30 帧时由 lsfg4 直接补三帧到 120 输出（延迟与 30 帧相同）。需要 120hz 屏幕、4k 输出、自制的 lossless.pack（由 pc 版《lossless scaling》打包，不随源分发），生成器选 motion 并重启游戏生效。与标准版二选一发送，不要同时加载两个 elf，也不要与 vicefx 同会话使用。 ps5 / ps5 pro + 120hz 屏幕（4k 输出）">
+  <div class="top"><span class="name">【插件】FGNG LSFG4 版（30→120，4K 输出专用）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v1.0.1</span><span>PS5 / PS5 Pro + 120Hz 屏幕（4K 输出）</span><span>2.12 MB</span><span>Swordpdf</span></div>
+  <p class="desc">FGNG 的 LSFG 4.0 变体：游戏锁 30 帧时由 LSFG4 直接补三帧到 120 输出（延迟与 30 帧相同）。需要 120Hz 屏幕、4K 输出、自制的 lossless.pack（由 PC 版《Lossless Scaling》打包，不随源分发），生成器选 MOTION 并重启游戏生效。与标准版二选一发送，不要同时加载两个 ELF，也不要与 ViceFX 同会话使用。</p>
+  <div class="acts"><a class="dl" href="https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1-lsfg4.elf" download>下载 ps5-fg-ng-lsfg4.elf</a>
+  <button class="cp" data-url="https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1-lsfg4.elf">复制直链</button>
+  <a class="src" href="https://github.com/Swordpdf/ps5-fgng/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 440004e937162c1edb1bcedadbc02d8006fed1320362539565e9eb4f8f8f025a</div>
+</article><article class="card" data-text="【插件】gta6 web trainer（手机/浏览器控制 + 33 条金手指） gta6-web-trainer gta vi 三合一训练器：ps5 端 elf（自动装媒体磁贴，手机浏览器开 http://&lt;ps5-ip&gt;:8080 遥控）+ 33 条原生金手指 json（血量/耐久/无限弹药/清通缉/22 种载具生成，见 pc 工具区）。前置：ps5debug-ng（:744）。⚠ 仅支持游戏 ppsa38500 01.002.001；载具生成金手指要开约 3 秒就关掉再上车，否则游戏冻结；先备份存档。 实测 13.60；需 ps5debug-ng (:744)">
+  <div class="top"><span class="name">【插件】GTA6 Web Trainer（手机/浏览器控制 + 33 条金手指）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v1.2.1</span><span>实测 13.60；需 ps5debug-NG (:744)</span><span>535 KB</span><span>deFIATer</span></div>
+  <p class="desc">GTA VI 三合一训练器：PS5 端 ELF（自动装媒体磁贴，手机浏览器开 http://&lt;PS5-IP&gt;:8080 遥控）+ 33 条原生金手指 JSON（血量/耐久/无限弹药/清通缉/22 种载具生成，见 PC 工具区）。前置：ps5debug-NG（:744）。⚠ 仅支持游戏 PPSA38500 01.002.001；载具生成金手指要开约 3 秒就关掉再上车，否则游戏冻结；先备份存档。</p>
+  <div class="acts"><a class="dl" href="https://github.com/deFIATer/GTA6-PS5-Web-Trainer/releases/download/v1.2.1/GTA6WebTrainer.elf" download>下载 GTA6WebTrainer.elf</a>
+  <button class="cp" data-url="https://github.com/deFIATer/GTA6-PS5-Web-Trainer/releases/download/v1.2.1/GTA6WebTrainer.elf">复制直链</button>
+  <a class="src" href="https://github.com/deFIATer/GTA6-PS5-Web-Trainer/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 f752dc4d01e60b8da13091aab78d30e7d3af8336c4d7f0063ff5b556d5406dc6</div>
+</article><article class="card" data-text="【插件】leonidax（gta vi 全能中文作弊器 53 页菜单） leonidax gta vi 全能简体中文内置修改器：直接驱动游戏自身 scaleform ui 的 53 页中文菜单（个人车提权/金钱/天气/传送/载具/模型等），进游戏按 l3+方块 呼出。前置：先加载 ps5debug-ng（端口 744，leonidaloader 会经 payload manager 自动拉起），再发本 elf。⚠ 严格限定游戏 ppsa38500 v01.002.001（固定基址 0x00400000），01.003.001 或其他版本勿用、选项会锁定；先备份存档。 实测 13.60；14.00 需 ps5debug-ng 1.3.4+">
+  <div class="top"><span class="name">【插件】LeonidaX（GTA VI 全能中文作弊器 53 页菜单）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v2.1.0</span><span>实测 13.60；14.00 需 ps5debug-NG 1.3.4+</span><span>1.06 MB</span><span>a0yark</span></div>
+  <p class="desc">GTA VI 全能简体中文内置修改器：直接驱动游戏自身 Scaleform UI 的 53 页中文菜单（个人车提权/金钱/天气/传送/载具/模型等），进游戏按 L3+方块 呼出。前置：先加载 ps5debug-NG（端口 744，LeonidaLoader 会经 Payload Manager 自动拉起），再发本 ELF。⚠ 严格限定游戏 PPSA38500 v01.002.001（固定基址 0x00400000），01.003.001 或其他版本勿用、选项会锁定；先备份存档。</p>
+  <div class="acts"><a class="dl" href="https://github.com/a0yark/LeonidaX/releases/download/v2.1.0/LeonidaX.elf" download>下载 LeonidaX.elf</a>
+  <button class="cp" data-url="https://github.com/a0yark/LeonidaX/releases/download/v2.1.0/LeonidaX.elf">复制直链</button>
+  <a class="src" href="https://github.com/a0yark/LeonidaX/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 0541b34e127f2c1b4d577553ab5d7f23c42264d35f3d361ff62716d1548d4436</div>
+</article><article class="card" data-text="【插件】openleonidamenu v0.8.1（gta vi 官方开源作弊菜单·自带简体中文） openleonida-menu leonida menu 官方开源重制版完整菜单：v0.8.0 起内置简体中文（跟随游戏语言自动切换，含 cjk 字形集），单 elf 发送即用、免 ps5debug。v0.8.1 新增：手动换挡（十字键左右）、转速表+氮气仪表多款样式、车库收纳特殊载具、队友同行/god mode、任务角色扮演。菜单内含版本更新提示。需 kstuff（没有会提示 this copy of the game needs kstuff）。数据目录 /data/openleonida。替代原 zh1 社区汉化版（官方已自带中文）。 游戏 01.002.001 + 01.003.001 双支持；需 kstuff，免 ps5debug">
+  <div class="top"><span class="name">【插件】OpenLeonidaMenu v0.8.1（GTA VI 官方开源作弊菜单·自带简体中文）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v0.8.1-menu</span><span>游戏 01.002.001 + 01.003.001 双支持；需 kstuff，免 ps5debug</span><span>6.65 MB</span><span>jamesst20（官方开源）</span></div>
+  <p class="desc">Leonida Menu 官方开源重制版完整菜单：v0.8.0 起内置简体中文（跟随游戏语言自动切换，含 CJK 字形集），单 ELF 发送即用、免 ps5debug。v0.8.1 新增：手动换挡（十字键左右）、转速表+氮气仪表多款样式、车库收纳特殊载具、队友同行/God mode、任务角色扮演。菜单内含版本更新提示。需 kstuff（没有会提示 This copy of the game needs kstuff）。数据目录 /data/openleonida。替代原 zh1 社区汉化版（官方已自带中文）。</p>
+  <div class="acts"><a class="dl" href="https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.1-menu/OpenLeonidaMenu-v0.8.1-f03d22a82.elf" download>下载 OpenLeonidaMenu-v0.8.1-f03d22a82.elf</a>
+  <button class="cp" data-url="https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.1-menu/OpenLeonidaMenu-v0.8.1-f03d22a82.elf">复制直链</button>
+  <a class="src" href="https://github.com/jamesst20/OpenLeonidaMenu/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 8162cce0c0c7d6e8f9bb1ab5b58c80441ddc3098c2b109f1feacadf328d121b1</div>
+</article><article class="card" data-text="【插件】pbz-fg v0.4.3（影之刃零专用帧生成 30→60/120） pbz-fg 《影之刃零 phantom blade zero》专用帧生成（基于 swordpdf fgng），游戏 ppsa34579 01.304.642：默认生成器 motion（推荐），可选 fsr3（generator=1）。模式 0=30→60、1=40→120、2=60→120（http://&lt;ps5-ip&gt;:8111 或 /data/ps5-fg-ng/settings.txt 切换）。ps5 pro 支持原生 pssr2 + 120hz vrr，支持 4k 10-bit/hdr 输出。实测覆盖基础版 ps5 固件 5.50、ps5/slim/pro 13.60，sdk 层兼容 14.40/14.42。启动游戏前关动态模糊；自动更新跳过 beta 预发布。 实测 5.50 / 13.60（ps5、slim、ps5 pro）；已按 ps5-payload-sdk 更新兼容 14.40/14.42">
+  <div class="top"><span class="name">【插件】PBZ-FG v0.4.3（影之刃零专用帧生成 30→60/120）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v0.4.3</span><span>实测 5.50 / 13.60（PS5、Slim、PS5 Pro）；已按 ps5-payload-sdk 更新兼容 14.40/14.42</span><span>1.37 MB</span><span>newHeath</span></div>
+  <p class="desc">《影之刃零 Phantom Blade Zero》专用帧生成（基于 Swordpdf FGNG），游戏 PPSA34579 01.304.642：默认生成器 MOTION（推荐），可选 FSR3（generator=1）。模式 0=30→60、1=40→120、2=60→120（http://&lt;PS5-IP&gt;:8111 或 /data/ps5-fg-ng/settings.txt 切换）。PS5 Pro 支持原生 PSSR2 + 120Hz VRR，支持 4K 10-bit/HDR 输出。实测覆盖基础版 PS5 固件 5.50、PS5/Slim/Pro 13.60，SDK 层兼容 14.40/14.42。启动游戏前关动态模糊；自动更新跳过 beta 预发布。</p>
+  <div class="acts"><a class="dl" href="https://github.com/newHeath/pbz-fg/releases/download/v0.4.3/pbz-fg-v0.4.3.elf" download>下载 pbz-fg.elf</a>
+  <button class="cp" data-url="https://github.com/newHeath/pbz-fg/releases/download/v0.4.3/pbz-fg-v0.4.3.elf">复制直链</button>
+  <a class="src" href="https://github.com/newHeath/pbz-fg/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 40de52337b11b109c8469f0e1dd82028498c4a4d27a7837d3d2fdf658f143a05</div>
+</article><article class="card" data-text="【插件】ps5-theme 2.30（主题插件 elf，14.xx 测试构建） ps5-theme 自定义主界面主题；v2.30 为 14.xx 测试构建（pre-release），另有 .plugin 版本。 homebrew / 14.xx test">
+  <div class="top"><span class="name">【插件】ps5-theme 2.30（主题插件 ELF，14.xx 测试构建）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v2.30</span><span>homebrew / 14.xx test</span><span>2.82 MB</span><span>Blaze414</span></div>
+  <p class="desc">自定义主界面主题；v2.30 为 14.xx 测试构建（pre-release），另有 .plugin 版本。</p>
+  <div class="acts"><a class="dl" href="https://github.com/Blaze414/ps5-theme/releases/download/v2.30/ps5-theme.elf" download>下载 ps5-theme.elf</a>
+  <button class="cp" data-url="https://github.com/Blaze414/ps5-theme/releases/download/v2.30/ps5-theme.elf">复制直链</button>
+  <a class="src" href="https://github.com/Blaze414/ps5-theme/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 f2e0b8a366fc7f15bd22dbcce3c20e830f8db1bbae6afccfd8b1b2c5e218570b</div>
+</article><article class="card" data-text="【插件】vicefx（gta vi 专用：fsr4 + fsr3 帧生成 + lsfg） ps5-vicefx 基于 ps5-mvfg 的 gta vi 专用增强：fsr4-soliz / fsr4.1.2 超分、fsr3 x2/x3/x4 与 lsfg 帧生成（lsfg 需自备 steam 版 lossless.dll 放 /data/vicefx/ps5-lsfg/）、windyfilm 光影。仅支持 gta vi ppsa38500 01.002.001/01.003.001 与 ppsa01547。自动更新会跳过 test 与作者撤回的版本（如 1.1.3-test3 在 14.42 崩溃已被撤），只取最新稳定版。 ps5 / ps5 pro 任意固件（需 elfldr 9021 + kstuff）">
+  <div class="top"><span class="name">【插件】ViceFX（GTA VI 专用：FSR4 + FSR3 帧生成 + LSFG）</span><span class="badge b-fk">个人化/精简</span></div>
+  <div class="meta"><span>v1.1.2</span><span>PS5 / PS5 Pro 任意固件（需 elfldr 9021 + kstuff）</span><span>35.84 MB</span><span>windystrife</span></div>
+  <p class="desc">基于 ps5-mvfg 的 GTA VI 专用增强：FSR4-SOLIZ / FSR4.1.2 超分、FSR3 x2/x3/x4 与 LSFG 帧生成（LSFG 需自备 Steam 版 Lossless.dll 放 /data/viceFx/ps5-lsfg/）、WINDYFILM 光影。仅支持 GTA VI PPSA38500 01.002.001/01.003.001 与 PPSA01547。自动更新会跳过 test 与作者撤回的版本（如 1.1.3-test3 在 14.42 崩溃已被撤），只取最新稳定版。</p>
+  <div class="acts"><a class="dl" href="https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.2/ps5-vicefx-1.1.2.elf" download>下载 ps5-vicefx.elf</a>
+  <button class="cp" data-url="https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.2/ps5-vicefx-1.1.2.elf">复制直链</button>
+  <a class="src" href="https://github.com/windystrife/ps5-vicefx/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 cf5eff9bae0304ed0cdcc5754f220e74360007a3027e7c26048a41e4bbafe461</div>
+</article><article class="card" data-text="【插件】v0idfps 1.0.0（解锁 30→60/120 fps） voidfps 解除 ps4/ps5 游戏 30 fps 限制：解锁到 60/120 fps（真实渲染帧，非插帧）；帧生成为实验性功能、默认关闭且非所有游戏可用。固件范围 1.00–14.42；发送前务必先关闭游戏。 homebrew">
+  <div class="top"><span class="name">【插件】v0idFPS 1.0.0（解锁 30→60/120 FPS）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v1.0.0</span><span>homebrew</span><span>2.90 MB</span><span>v0idwalker-ai855</span></div>
+  <p class="desc">解除 PS4/PS5 游戏 30 FPS 限制：解锁到 60/120 FPS（真实渲染帧，非插帧）；帧生成为实验性功能、默认关闭且非所有游戏可用。固件范围 1.00–14.42；发送前务必先关闭游戏。</p>
+  <div class="acts"><a class="dl" href="https://github.com/v0idwalker-ai855/v0idFPS/releases/download/1.0.0/v0idFPS_v1.0.0.elf" download>下载 v0idFPS_v1.0.0.elf</a>
+  <button class="cp" data-url="https://github.com/v0idwalker-ai855/v0idFPS/releases/download/1.0.0/v0idFPS_v1.0.0.elf">复制直链</button>
+  <a class="src" href="https://github.com/v0idwalker-ai855/v0idFPS/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 fb975d67781ff8ee0d819ee35f8e6de8e80da86c73b731db333945cf37b7493a</div>
+</article><article class="card" data-text="【插件】ytps5 1.4.0（youtube 去广 + sponsorblock + 倍速） ytps5 给官方 youtube 应用去广告 + sponsorblock + 播放器内倍速控制；开发者标注针对已折腾 fw 8.20。 8.20（官方 youtube app）">
+  <div class="top"><span class="name">【插件】ytps5 1.4.0（YouTube 去广 + SponsorBlock + 倍速）</span><span class="badge b-up">原版</span></div>
+  <div class="meta"><span>v1.4.0</span><span>8.20（官方 YouTube App）</span><span>8.58 MB</span><span>MasterShivnath007</span></div>
+  <p class="desc">给官方 YouTube 应用去广告 + SponsorBlock + 播放器内倍速控制；开发者标注针对已折腾 FW 8.20。</p>
+  <div class="acts"><a class="dl" href="https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.4.0/ytps5.elf" download>下载 ytps5.elf</a>
+  <button class="cp" data-url="https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.4.0/ytps5.elf">复制直链</button>
+  <a class="src" href="https://github.com/MasterShivnath007/ytps5-sponsorblock/releases" target="_blank" rel="noopener">上游 Release</a></div>
+  <div class="hash">sha256 b8b663587daa186e5978f724abe1f8bb3120bcedfd76b61c417c1fd59dbf990e</div>
+</article></div></section></div>
+<section class="cat" id="pc"><h2>PC 端工具 / 配套文件（不放进 repo.json）</h2><ul><li><a href="https://github.com/deFIATer/GTA6-PS5-Web-Trainer/releases/download/v1.2.1/PPSA38500_01.002.001_FULL_33_CheatRunner.json">gta6-cheats-33.json</a> — GTA VI 33 条原生金手指 JSON（etaHEN/CheatRunner/Cheat Manager 用）：FTP 复制到 PS5 的 /data/etaHEN/cheats/json/。仅限游戏 PPSA38500 01.002.001。 (93216 B)</li></ul></section>
+<footer>
+<p>JSON 索引：<a href="index.json">index.json</a>（完整目录 + 固件/来源/变体） · <a href="repo.json">repo.json</a>（Payload Manager 源） · <a href="sources.json">sources.json</a>（上游/变体/更新追踪）</p>
+<p>说明：原版=上游官方；个人化/精简=社区整合或固件特化（如仅 14.xx / 仅 13.60）；汉化=中文适配或中文开发者作品。固件版本请严格对号入座，选错 kstuff 不会报错。</p>
+</footer>
+</div>
+<script>
+function cp(id,btn){var el=document.getElementById(id);var v=el.value||el.dataset.url;var done=function(){var t=btn.textContent;btn.textContent='已复制';setTimeout(function(){btn.textContent=t},1200)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(v).then(done,function(){el.select();document.execCommand('copy');done()})}else{var i=document.createElement('input');i.value=v;document.body.appendChild(i);i.select();document.execCommand('copy');document.body.removeChild(i);done()}}
+document.getElementById('q').addEventListener('input',function(){
+  var k=this.value.trim().toLowerCase();
+  document.querySelectorAll('.card').forEach(function(c){c.style.display=(!k||c.dataset.text.indexOf(k)>=0)?'':'none';});
+  document.querySelectorAll('section.cat').forEach(function(s){var vis=s.querySelectorAll('.card:not([style*="none"])').length; if(s.id!=='pc') s.style.display=(!k||vis>0)?'':'none';});
+});
+</script></body></html>
