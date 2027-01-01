@@ -1,0 +1,490 @@
+{
+  "note": "上游源清单（更新追踪用）。upstream=原版；fork=个人化/精简/固件特化；zh=汉化/中文适配。",
+  "repos": [
+    {
+      "repo": "etaHEN/etaHEN",
+      "label": "etaHEN 官方（AIO payload）",
+      "check": "https://github.com/etaHEN/etaHEN/releases.atom"
+    },
+    {
+      "repo": "EchoStretch/kstuff-ng",
+      "label": "kstuff-ng 官方",
+      "check": "https://github.com/EchoStretch/kstuff-ng/releases.atom"
+    },
+    {
+      "repo": "Pharaoh2k/kstuff-ng-p2k",
+      "label": "kstuff-ng-p2k 整合版",
+      "check": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases.atom"
+    },
+    {
+      "repo": "Fenix46/kstuff-ng-14.xx",
+      "label": "ElKerninoStuff（14.xx 精简）",
+      "check": "https://github.com/Fenix46/kstuff-ng-14.xx/releases.atom"
+    },
+    {
+      "repo": "GronedWaffel/etahen-11.00-13.60",
+      "label": "etaHEN 11.00–13.60 第三方整合",
+      "check": "https://github.com/GronedWaffel/etahen-11.00-13.60/releases.atom"
+    },
+    {
+      "repo": "mushidani/etaHEN-13.60",
+      "label": "etaHEN 13.60 第三方整合",
+      "check": "https://github.com/mushidani/etaHEN-13.60/releases.atom"
+    },
+    {
+      "repo": "itsPLK/ps5-payload-manager",
+      "label": "PS5 Payload Manager",
+      "check": "https://github.com/itsPLK/ps5-payload-manager/releases.atom"
+    },
+    {
+      "repo": "ps5-payload-dev/elfldr",
+      "label": "elfldr",
+      "check": "https://github.com/ps5-payload-dev/elfldr/releases.atom"
+    },
+    {
+      "repo": "itsPLK/ps5-webkit-autoloader",
+      "label": "webkit-autoloader",
+      "check": "https://github.com/itsPLK/ps5-webkit-autoloader/releases.atom"
+    },
+    {
+      "repo": "drakmor/ShadowMountPlus",
+      "label": "ShadowMountPlus",
+      "check": "https://github.com/drakmor/ShadowMountPlus/releases.atom"
+    },
+    {
+      "repo": "drakmor/nanoDNS",
+      "label": "nanoDNS",
+      "check": "https://github.com/drakmor/nanoDNS/releases.atom"
+    },
+    {
+      "repo": "ps5-payload-dev/ftpsrv",
+      "label": "ftpsrv",
+      "check": "https://github.com/ps5-payload-dev/ftpsrv/releases.atom"
+    },
+    {
+      "repo": "v0idwalker-ai855/v0idFPS",
+      "label": "v0idFPS",
+      "check": "https://github.com/v0idwalker-ai855/v0idFPS/releases.atom"
+    },
+    {
+      "repo": "porhe911/Common-FPS-for-PS5",
+      "label": "Common FPS",
+      "check": "https://github.com/porhe911/Common-FPS-for-PS5/releases.atom"
+    },
+    {
+      "repo": "0xZ3n0x/BlueV",
+      "label": "BlueV 蓝牙音频",
+      "check": "https://github.com/0xZ3n0x/BlueV/releases.atom"
+    },
+    {
+      "repo": "Blaze414/ps5-theme",
+      "label": "ps5-theme",
+      "check": "https://github.com/Blaze414/ps5-theme/releases.atom"
+    },
+    {
+      "repo": "MasterShivnath007/ytps5-sponsorblock",
+      "label": "ytps5",
+      "check": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases.atom"
+    },
+    {
+      "repo": "sunnyqeen/autokstuff",
+      "label": "autokstuff",
+      "check": "https://github.com/sunnyqeen/autokstuff/releases.atom"
+    },
+    {
+      "repo": "owendswang/ps5-syslang",
+      "label": "syslang（系统语言）",
+      "check": "https://github.com/owendswang/ps5-syslang/releases.atom"
+    },
+    {
+      "repo": "diyforfun/ps5-cn-home",
+      "label": "ps5-cn-home（简繁中文+回主界面）",
+      "check": "https://github.com/diyforfun/ps5-cn-home/releases.atom"
+    },
+    {
+      "repo": "owendswang/ps5-web-file-manager",
+      "label": "Web File Manager",
+      "check": "https://github.com/owendswang/ps5-web-file-manager/releases.atom"
+    },
+    {
+      "repo": "phantomptr/ps5upload",
+      "label": "PS5Upload（传游戏/安装/串流，PC 端）",
+      "check": "https://github.com/phantomptr/ps5upload/releases.atom"
+    },
+    {
+      "repo": "Gezine/Y2JB",
+      "label": "Y2JB（YouTube 自动折腾，4.03–14.42）",
+      "check": "https://github.com/Gezine/Y2JB/releases.atom"
+    },
+    {
+      "repo": "JKamsker/onionHEN",
+      "label": "OnionHEN（4.03–13.60 一体化 HEN）",
+      "check": "https://github.com/JKamsker/onionHEN/releases.atom"
+    },
+    {
+      "repo": "LightningMods/Itemzflow",
+      "label": "Itemzflow（PS4 游戏管理/主菜单替代）",
+      "check": "https://github.com/LightningMods/Itemzflow/releases.atom"
+    },
+    {
+      "repo": "etaHEN/etaHEN-Plugins",
+      "label": "etaHEN 插件 SDK",
+      "check": "https://github.com/etaHEN/etaHEN-Plugins/releases.atom"
+    },
+    {
+      "repo": "itsPLK/ps5-y2jb-autoloader",
+      "label": "Y2JB 自动加载器",
+      "check": "https://github.com/itsPLK/ps5-y2jb-autoloader/releases.atom"
+    },
+    {
+      "repo": "itsPLK/ps5-bdjb-autoloader",
+      "label": "BD-JB 自动加载器",
+      "check": "https://github.com/itsPLK/ps5-bdjb-autoloader/releases.atom"
+    },
+    {
+      "repo": "itsPLK/ps5-lua-autoloader",
+      "label": "Lua 自动加载器",
+      "check": "https://github.com/itsPLK/ps5-lua-autoloader/releases.atom"
+    },
+    {
+      "repo": "EchoStretch/kstuff-lite",
+      "label": "kstuff-lite（≤13.60 轻量版）",
+      "check": "https://github.com/EchoStretch/kstuff-lite/releases.atom"
+    },
+    {
+      "repo": "Fenix46/ShadowMountPlus-14.23",
+      "label": "ShadowMountPlus 14.xx 特化分支",
+      "check": "https://github.com/Fenix46/ShadowMountPlus-14.23/releases.atom"
+    },
+    {
+      "repo": "Darkatek7/ps5-fsr-framegen",
+      "label": "ps5-fsr-framegen（FSR3 帧生成）",
+      "check": "https://github.com/Darkatek7/ps5-fsr-framegen/releases.atom"
+    },
+    {
+      "repo": "windystrife/ps5-vicefx",
+      "label": "ViceFX（FSR4 + 帧生成，GTA VI）",
+      "check": "https://github.com/windystrife/ps5-vicefx/releases.atom"
+    },
+    {
+      "repo": "Rainy-sunrise/PS5-14.00-SysLang",
+      "label": "14.00 简体中文 syslang 实测构建（无 Release 资产，raw 文件）",
+      "check": "https://github.com/Rainy-sunrise/PS5-14.00-SysLang/releases.atom"
+    },
+    {
+      "repo": "nexgen999/PS5_Payload_Manager_Updater",
+      "label": "第三方 Payload Manager 聚合 JSON（参考/未镜像）",
+      "check": "https://github.com/nexgen999/PS5_Payload_Manager_Updater"
+    }
+  ],
+  "items": [
+    {
+      "id": "kstuff-ng-14xx",
+      "name": "kstuff-ng v1.06（14.00–14.42 官方）",
+      "kind": "upstream",
+      "repo": "EchoStretch/kstuff-ng",
+      "variant_of": "",
+      "version": "v1.06",
+      "firmware": "14.00–14.42",
+      "upstream_url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff-14xx.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases"
+    },
+    {
+      "id": "kstuff-ng-p2k",
+      "name": "kstuff-ng-p2k 1.06.5（全版本 1.00–14.42 推荐）",
+      "kind": "fork",
+      "repo": "Pharaoh2k/kstuff-ng-p2k",
+      "variant_of": "kstuff-ng",
+      "version": "v1.06.5",
+      "firmware": "1.00–14.42",
+      "upstream_url": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases/download/v1.06-p2k.5/kstuff-ng-p2k-1.06.5.elf",
+      "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases"
+    },
+    {
+      "id": "elkerninostuff",
+      "name": "ElKerninoStuff v0.2.0（14.00–14.42 精简 no-TF）",
+      "kind": "fork",
+      "repo": "Fenix46/kstuff-ng-14.xx",
+      "variant_of": "kstuff-ng",
+      "version": "v0.2.0",
+      "firmware": "14.00–14.42",
+      "upstream_url": "https://github.com/Fenix46/kstuff-ng-14.xx/releases/download/v0.2.0/kstuff.elf",
+      "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases"
+    },
+    {
+      "id": "etahen-30b",
+      "name": "etaHEN 3.0B（14.00–14.42 官方 Beta）",
+      "kind": "upstream",
+      "repo": "etaHEN/etaHEN",
+      "variant_of": "",
+      "version": "3.0B",
+      "firmware": "14.00–14.42",
+      "upstream_url": "https://github.com/etaHEN/etaHEN/releases/download/3.0B/etaHEN-3.0B.elf",
+      "source": "https://github.com/etaHEN/etaHEN/releases"
+    },
+    {
+      "id": "pldmgr",
+      "name": "PS5 Payload Manager v0.6.7（网页管理器 / 支持本源自定义源）",
+      "kind": "upstream",
+      "repo": "itsPLK/ps5-payload-manager",
+      "variant_of": "",
+      "version": "v0.6.7",
+      "firmware": "all",
+      "upstream_url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.7/pldmgr_v0.6.7.elf",
+      "source": "https://github.com/itsPLK/ps5-payload-manager/releases"
+    },
+    {
+      "id": "elfldr",
+      "name": "elfldr v0.28（9021 首跳加载器）",
+      "kind": "upstream",
+      "repo": "ps5-payload-dev/elfldr",
+      "variant_of": "",
+      "version": "v0.28",
+      "firmware": "all",
+      "upstream_url": "https://github.com/ps5-payload-dev/elfldr/releases/download/v0.28/elfldr-ps5.elf",
+      "source": "https://github.com/ps5-payload-dev/elfldr/releases"
+    },
+    {
+      "id": "elnino-autoloader",
+      "name": "ElNino Autoloader v1.0.8（14.00–14.42 主屏自动越狱）",
+      "kind": "fork",
+      "repo": "eymenhuda/elnino-autoloader",
+      "variant_of": "",
+      "version": "elnino-v1.0.8",
+      "firmware": "14.00–14.42",
+      "upstream_url": "https://github.com/eymenhuda/elnino-autoloader/releases/download/elnino-v1.0.8/eymenhuda-elninoautoloader.elf",
+      "source": "https://github.com/eymenhuda/elnino-autoloader/releases"
+    },
+    {
+      "id": "shadowmountplus",
+      "name": "ShadowMountPlus 1.7beta14a（自动挂载/安装）",
+      "kind": "upstream",
+      "repo": "drakmor/ShadowMountPlus",
+      "variant_of": "",
+      "version": "1.7beta14a",
+      "firmware": "all (需要 kstuff-lite v1.05+)",
+      "upstream_url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta14a/ShadowMountPlus_1.7beta14a.zip",
+      "source": "https://github.com/drakmor/ShadowMountPlus/releases"
+    },
+    {
+      "id": "shadowmountplus-14xx",
+      "name": "ShadowMountPlus 14.23 分支（14.00–14.42 特化）",
+      "kind": "fork",
+      "repo": "Fenix46/ShadowMountPlus-14.23",
+      "variant_of": "shadowmountplus",
+      "version": "1.7beta11-14.23.2",
+      "firmware": "14.00 / 14.10 / 14.20 / 14.22 / 14.23 / 14.40 / 14.42",
+      "upstream_url": "https://github.com/Fenix46/ShadowMountPlus-14.23/releases/download/1.7beta11-14.23.2/shadowmountplus.elf",
+      "source": "https://github.com/Fenix46/ShadowMountPlus-14.23/releases"
+    },
+    {
+      "id": "nanodns",
+      "name": "nanoDNS 0.4a（DNS 拦截 / 防更新）",
+      "kind": "upstream",
+      "repo": "drakmor/nanoDNS",
+      "variant_of": "",
+      "version": "0.4a",
+      "firmware": "all (PS4/PS5)",
+      "upstream_url": "https://github.com/drakmor/nanoDNS/releases/download/0.4a/nanodns.elf",
+      "source": "https://github.com/drakmor/nanoDNS/releases"
+    },
+    {
+      "id": "ftpsrv",
+      "name": "ftpsrv v0.23（FTP 服务器）",
+      "kind": "upstream",
+      "repo": "ps5-payload-dev/ftpsrv",
+      "variant_of": "",
+      "version": "v0.23",
+      "firmware": "all",
+      "upstream_url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.23/ftpsrv-ps5.elf",
+      "source": "https://github.com/ps5-payload-dev/ftpsrv/releases"
+    },
+    {
+      "id": "voidfps",
+      "name": "v0idFPS 1.0.0（解锁 30→60/120 FPS）",
+      "kind": "upstream",
+      "repo": "v0idwalker-ai855/v0idFPS",
+      "variant_of": "",
+      "version": "1.0.0",
+      "firmware": "homebrew",
+      "upstream_url": "https://github.com/v0idwalker-ai855/v0idFPS/releases/download/1.0.0/v0idFPS_v1.0.0.elf",
+      "source": "https://github.com/v0idwalker-ai855/v0idFPS/releases"
+    },
+    {
+      "id": "common-fps-elf",
+      "name": "Common FPS for PS5 v1.2.6（独立 ELF 版）",
+      "kind": "upstream",
+      "repo": "porhe911/Common-FPS-for-PS5",
+      "variant_of": "",
+      "version": "v1.2.6",
+      "firmware": "homebrew",
+      "upstream_url": "https://github.com/porhe911/Common-FPS-for-PS5/releases/download/v1.2.6/Common_FPS_PS5_v1.2.6.elf",
+      "source": "https://github.com/porhe911/Common-FPS-for-PS5/releases"
+    },
+    {
+      "id": "bluev",
+      "name": "BlueV 0.5.0（蓝牙音频输出）",
+      "kind": "upstream",
+      "repo": "0xZ3n0x/BlueV",
+      "variant_of": "",
+      "version": "v0.5.0",
+      "firmware": "homebrew",
+      "upstream_url": "https://github.com/0xZ3n0x/BlueV/releases/download/v0.5.0/bluev.elf",
+      "source": "https://github.com/0xZ3n0x/BlueV/releases"
+    },
+    {
+      "id": "ps5-theme",
+      "name": "ps5-theme 2.30（主题插件 ELF，14.xx 测试构建）",
+      "kind": "upstream",
+      "repo": "Blaze414/ps5-theme",
+      "variant_of": "",
+      "version": "v2.30",
+      "firmware": "homebrew / 14.xx test",
+      "upstream_url": "https://github.com/Blaze414/ps5-theme/releases/download/v2.30/ps5-theme.elf",
+      "source": "https://github.com/Blaze414/ps5-theme/releases"
+    },
+    {
+      "id": "ytps5",
+      "name": "ytps5 1.4.0（YouTube 去广 + SponsorBlock + 倍速）",
+      "kind": "upstream",
+      "repo": "MasterShivnath007/ytps5-sponsorblock",
+      "variant_of": "",
+      "version": "v1.4.0",
+      "firmware": "8.20（官方 YouTube App）",
+      "upstream_url": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases/download/v1.4.0/ytps5.elf",
+      "source": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases"
+    },
+    {
+      "id": "pbz-fg",
+      "name": "PBZ-FG v0.4.3（影之刃零专用帧生成 30→60/120）",
+      "kind": "upstream",
+      "repo": "newHeath/pbz-fg",
+      "variant_of": "",
+      "version": "v0.4.3",
+      "firmware": "实测 5.50 / 13.60（PS5、Slim、PS5 Pro）；已按 ps5-payload-sdk 更新兼容 14.40/14.42",
+      "upstream_url": "https://github.com/newHeath/pbz-fg/releases/download/v0.4.3/pbz-fg-v0.4.3.elf",
+      "source": "https://github.com/newHeath/pbz-fg/releases"
+    },
+    {
+      "id": "ps5-vicefx",
+      "name": "ViceFX（GTA VI 专用：FSR4 + FSR3 帧生成 + LSFG）",
+      "kind": "fork",
+      "repo": "windystrife/ps5-vicefx",
+      "variant_of": "",
+      "version": "v1.1.2",
+      "firmware": "PS5 / PS5 Pro 任意固件（需 elfldr 9021 + kstuff）",
+      "upstream_url": "https://github.com/windystrife/ps5-vicefx/releases/download/v1.1.2/ps5-vicefx-1.1.2.elf",
+      "source": "https://github.com/windystrife/ps5-vicefx/releases"
+    },
+    {
+      "id": "fgng",
+      "name": "FGNG（GTA VI 帧生成官方线 30→60/120，支持到 14.42）",
+      "kind": "upstream",
+      "repo": "Swordpdf/ps5-fgng",
+      "variant_of": "",
+      "version": "v1.0.1",
+      "firmware": "PS5 / PS5 Pro，固件最高 14.42（1.0.1 修复 14.20–14.42 启动）",
+      "upstream_url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1.elf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases"
+    },
+    {
+      "id": "fgng-lsfg4",
+      "name": "FGNG LSFG4 版（30→120，4K 输出专用）",
+      "kind": "upstream",
+      "repo": "Swordpdf/ps5-fgng",
+      "variant_of": "",
+      "version": "v1.0.1",
+      "firmware": "PS5 / PS5 Pro + 120Hz 屏幕（4K 输出）",
+      "upstream_url": "https://github.com/Swordpdf/ps5-fgng/releases/download/v1.0.1/ps5-fg-ng-1.0.1-lsfg4.elf",
+      "source": "https://github.com/Swordpdf/ps5-fgng/releases"
+    },
+    {
+      "id": "leonidax",
+      "name": "LeonidaX（GTA VI 全能中文作弊器 53 页菜单）",
+      "kind": "upstream",
+      "repo": "a0yark/LeonidaX",
+      "variant_of": "",
+      "version": "v2.1.0",
+      "firmware": "实测 13.60；14.00 需 ps5debug-NG 1.3.4+",
+      "upstream_url": "https://github.com/a0yark/LeonidaX/releases/download/v2.1.0/LeonidaX.elf",
+      "source": "https://github.com/a0yark/LeonidaX/releases"
+    },
+    {
+      "id": "openleonida-menu",
+      "name": "OpenLeonidaMenu v0.8.1（GTA VI 官方开源作弊菜单·自带简体中文）",
+      "kind": "upstream",
+      "repo": "jamesst20/OpenLeonidaMenu",
+      "variant_of": "",
+      "version": "v0.8.1-menu",
+      "firmware": "游戏 01.002.001 + 01.003.001 双支持；需 kstuff，免 ps5debug",
+      "upstream_url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.1-menu/OpenLeonidaMenu-v0.8.1-f03d22a82.elf",
+      "source": "https://github.com/jamesst20/OpenLeonidaMenu/releases"
+    },
+    {
+      "id": "gta6-web-trainer",
+      "name": "GTA6 Web Trainer（手机/浏览器控制 + 33 条金手指）",
+      "kind": "upstream",
+      "repo": "deFIATer/GTA6-PS5-Web-Trainer",
+      "variant_of": "",
+      "version": "v1.2.1",
+      "firmware": "实测 13.60；需 ps5debug-NG (:744)",
+      "upstream_url": "https://github.com/deFIATer/GTA6-PS5-Web-Trainer/releases/download/v1.2.1/GTA6WebTrainer.elf",
+      "source": "https://github.com/deFIATer/GTA6-PS5-Web-Trainer/releases"
+    },
+    {
+      "id": "autokstuff",
+      "name": "autokstuff v1.6（运行自制游戏时自动暂停 kstuff）",
+      "kind": "upstream",
+      "repo": "sunnyqeen/autokstuff",
+      "variant_of": "",
+      "version": "v1.6",
+      "firmware": "homebrew",
+      "upstream_url": "https://github.com/sunnyqeen/autokstuff/releases/download/v1.6/autokstuff.elf",
+      "source": "https://github.com/sunnyqeen/autokstuff/releases"
+    },
+    {
+      "id": "syslang-zh-hans",
+      "name": "系统语言→简体中文 syslang v0.4（owendswang）",
+      "kind": "zh",
+      "repo": "owendswang/ps5-syslang",
+      "variant_of": "",
+      "version": "v0.4",
+      "firmware": "all（日版锁区机可用）",
+      "upstream_url": "https://github.com/owendswang/ps5-syslang/releases/download/v0.4/syslang-zh-Hans-v0.4.elf",
+      "source": "https://github.com/owendswang/ps5-syslang/releases"
+    },
+    {
+      "id": "syslang-1400-rainy",
+      "name": "PS5 14.00 简体中文 syslang（Rainy-sunrise 实机验证版）",
+      "kind": "zh-fork",
+      "repo": "Rainy-sunrise/PS5-14.00-SysLang",
+      "variant_of": "syslang-zh-hans",
+      "version": "14.00-tested (252288 B)",
+      "firmware": "14.00（日版锁区机实测）",
+      "upstream_url": "https://raw.githubusercontent.com/Rainy-sunrise/PS5-14.00-SysLang/main/build/syslang-zh-Hans.elf",
+      "source": "https://github.com/Rainy-sunrise/PS5-14.00-SysLang"
+    },
+    {
+      "id": "web-file-mgr",
+      "name": "PS5 Web File Manager v1.19（网页文件管理器，中文开发者）",
+      "kind": "zh",
+      "repo": "owendswang/ps5-web-file-manager",
+      "variant_of": "",
+      "version": "v1.19",
+      "firmware": "all（v1.18+ 支持 FW 14.xx）",
+      "upstream_url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/web-file-mgr-v1.19.elf",
+      "source": "https://github.com/owendswang/ps5-web-file-manager/releases"
+    },
+    {
+      "id": "wfm-7zip-helper",
+      "name": "Web File Manager 7-Zip Helper v1.19",
+      "kind": "zh",
+      "repo": "owendswang/ps5-web-file-manager",
+      "variant_of": "",
+      "version": "v1.19",
+      "firmware": "all",
+      "upstream_url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.19/wfm-7zip-helper.elf",
+      "source": "https://github.com/owendswang/ps5-web-file-manager/releases"
+    }
+  ]
+}
