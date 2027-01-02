@@ -415,9 +415,9 @@
       "kind": "upstream",
       "repo": "jamesst20/OpenLeonidaMenu",
       "variant_of": "",
-      "version": "v0.8.1-menu",
+      "version": "v0.8.3-menu",
       "firmware": "游戏 01.002.001 + 01.003.001 双支持；需 kstuff，免 ps5debug",
-      "upstream_url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.1-menu/OpenLeonidaMenu-v0.8.1-f03d22a82.elf",
+      "upstream_url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.3-menu/OpenLeonidaMenu-v0.8.3-08654e2.elf",
       "source": "https://github.com/jamesst20/OpenLeonidaMenu/releases"
     },
     {

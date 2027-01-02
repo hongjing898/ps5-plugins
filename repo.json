@@ -13,7 +13,7 @@
       "category": "Kernel Exploit · 内核/FPKG",
       "checksum": "4774ca67f714d2ea2e26b7cd24f59ea949ecf51ecd3545908e84b903046df002",
       "author": "EchoStretch / mja00",
-      "icon_key": "kernel",
+      "icon_key": "kstuff-ng-14xx",
       "source": "https://github.com/EchoStretch/kstuff-ng/releases"
     },
     {
@@ -27,7 +27,7 @@
       "category": "Kernel Exploit · 内核/FPKG",
       "checksum": "525a4442100db8cf5ff9b1b32470554d205b5510a7243d945cffb85f3282281b",
       "author": "Pharaoh2k",
-      "icon_key": "kernel",
+      "icon_key": "kstuff-ng-p2k",
       "source": "https://github.com/Pharaoh2k/kstuff-ng-p2k/releases"
     },
     {
@@ -41,7 +41,7 @@
       "category": "Kernel Exploit · 内核/FPKG",
       "checksum": "07805360bf759b0761520ba1f90ba7e32347a8776b5739edc49318e1af162e68",
       "author": "Fenix46",
-      "icon_key": "kernel",
+      "icon_key": "elkerninostuff",
       "source": "https://github.com/Fenix46/kstuff-ng-14.xx/releases"
     },
     {
@@ -55,7 +55,7 @@
       "category": "HEN · 工具箱",
       "checksum": "30494fec48ce597016ee6b5dfb1d325d55aab5e0b93d0aa7d186a8a19923010d",
       "author": "etaHEN",
-      "icon_key": "hen",
+      "icon_key": "etahen-30b",
       "source": "https://github.com/etaHEN/etaHEN/releases"
     },
     {
@@ -69,7 +69,7 @@
       "category": "Loader · 加载器/管理器",
       "checksum": "08a7d721f2f266f292cbb13d64d6b1e21f671b75e8d7c87b2cb098e9ccb844fb",
       "author": "itsPLK",
-      "icon_key": "loader",
+      "icon_key": "pldmgr",
       "source": "https://github.com/itsPLK/ps5-payload-manager/releases"
     },
     {
@@ -83,7 +83,7 @@
       "category": "Loader · 加载器/管理器",
       "checksum": "66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458",
       "author": "ps5-payload-dev",
-      "icon_key": "loader",
+      "icon_key": "elfldr",
       "source": "https://github.com/ps5-payload-dev/elfldr/releases"
     },
     {
@@ -97,7 +97,7 @@
       "category": "Loader · 加载器/管理器",
       "checksum": "040af33f27016ddb3806b93dc70aaa7d64ff3d4b1d8e77122a06902c3e5ff157",
       "author": "eymenhuda / itsPLK / BreadJS",
-      "icon_key": "loader",
+      "icon_key": "elnino-autoloader",
       "source": "https://github.com/eymenhuda/elnino-autoloader/releases"
     },
     {
@@ -111,7 +111,7 @@
       "category": "Mount · 挂载/网络",
       "checksum": "5972bb863c056cbc8f01631386c091057dfdf00f0fdef2f18d8953672cec5808",
       "author": "drakmor",
-      "icon_key": "mount",
+      "icon_key": "shadowmountplus",
       "source": "https://github.com/drakmor/ShadowMountPlus/releases"
     },
     {
@@ -125,7 +125,7 @@
       "category": "Mount · 挂载/网络",
       "checksum": "daa33717855bfb01d3ba25142472e7840c1c6e56946015364bb8b107e210c63e",
       "author": "Fenix46（基于 drakmor）",
-      "icon_key": "mount",
+      "icon_key": "shadowmountplus-14xx",
       "source": "https://github.com/Fenix46/ShadowMountPlus-14.23/releases"
     },
     {
@@ -139,7 +139,7 @@
       "category": "Mount · 挂载/网络",
       "checksum": "9accb9763d126fd012eb75d870791d6ed104036424d63cefd7bbc37713b1f464",
       "author": "drakmor",
-      "icon_key": "mount",
+      "icon_key": "nanodns",
       "source": "https://github.com/drakmor/nanoDNS/releases"
     },
     {
@@ -153,7 +153,7 @@
       "category": "Mount · 挂载/网络",
       "checksum": "93a20d6279e41af4a3d7c5d19edfa7954711a30e6dee921f7a33f3e447ef2ab9",
       "author": "ps5-payload-dev",
-      "icon_key": "mount",
+      "icon_key": "ftpsrv",
       "source": "https://github.com/ps5-payload-dev/ftpsrv/releases"
     },
     {
@@ -167,7 +167,7 @@
       "category": "Plugin · 插件/优化",
       "checksum": "fb975d67781ff8ee0d819ee35f8e6de8e80da86c73b731db333945cf37b7493a",
       "author": "v0idwalker-ai855",
-      "icon_key": "plugin",
+      "icon_key": "voidfps",
       "source": "https://github.com/v0idwalker-ai855/v0idFPS/releases"
     },
     {
@@ -181,7 +181,7 @@
       "category": "Plugin · 插件/优化",
       "checksum": "9b647d6f38d395beaf613c1311d41bda72216cfc381fb17ec62ed4b6943eef5a",
       "author": "porhe911",
-      "icon_key": "plugin",
+      "icon_key": "common-fps-elf",
       "source": "https://github.com/porhe911/Common-FPS-for-PS5/releases"
     },
     {
@@ -195,7 +195,7 @@
       "category": "Plugin · 插件/优化",
       "checksum": "16b9912160119eb3a6561738a29aad03d4e549594a802734f61edbeed60358e8",
       "author": "0xZ3n0x",
-      "icon_key": "plugin",
+      "icon_key": "bluev",
       "source": "https://github.com/0xZ3n0x/BlueV/releases"
     },
     {
@@ -209,7 +209,7 @@
       "category": "Plugin · 插件/优化",
       "checksum": "f2e0b8a366fc7f15bd22dbcce3c20e830f8db1bbae6afccfd8b1b2c5e218570b",
       "author": "Blaze414",
-      "icon_key": "plugin",
+      "icon_key": "ps5-theme",
       "source": "https://github.com/Blaze414/ps5-theme/releases"
     },
     {
@@ -223,7 +223,7 @@
       "category": "Plugin · 插件/优化",
       "checksum": "b8b663587daa186e5978f724abe1f8bb3120bcedfd76b61c417c1fd59dbf990e",
       "author": "MasterShivnath007",
-      "icon_key": "plugin",
+      "icon_key": "ytps5",
       "source": "https://github.com/MasterShivnath007/ytps5-sponsorblock/releases"
     },
     {
@@ -237,7 +237,7 @@
       "category": "Plugin · 插件/优化",
       "checksum": "40de52337b11b109c8469f0e1dd82028498c4a4d27a7837d3d2fdf658f143a05",
       "author": "newHeath",
-      "icon_key": "plugin",
+      "icon_key": "pbz-fg",
       "source": "https://github.com/newHeath/pbz-fg/releases"
     },
     {
@@ -251,7 +251,7 @@
       "category": "Plugin · 插件/优化",
       "checksum": "cf5eff9bae0304ed0cdcc5754f220e74360007a3027e7c26048a41e4bbafe461",
       "author": "windystrife",
-      "icon_key": "plugin",
+      "icon_key": "ps5-vicefx",
       "source": "https://github.com/windystrife/ps5-vicefx/releases"
     },
     {
@@ -265,7 +265,7 @@
       "category": "Plugin · 插件/优化",
       "checksum": "b0c908816b1eb69a176b6e890b55debd07c4fa62d721468c072d7680b0b4ff22",
       "author": "Swordpdf",
-      "icon_key": "plugin",
+      "icon_key": "fgng",
       "source": "https://github.com/Swordpdf/ps5-fgng/releases"
     },
     {
@@ -279,7 +279,7 @@
       "category": "Plugin · 插件/优化",
       "checksum": "440004e937162c1edb1bcedadbc02d8006fed1320362539565e9eb4f8f8f025a",
       "author": "Swordpdf",
-      "icon_key": "plugin",
+      "icon_key": "fgng-lsfg4",
       "source": "https://github.com/Swordpdf/ps5-fgng/releases"
     },
     {
@@ -293,21 +293,21 @@
       "category": "Plugin · 插件/优化",
       "checksum": "0541b34e127f2c1b4d577553ab5d7f23c42264d35f3d361ff62716d1548d4436",
       "author": "a0yark",
-      "icon_key": "plugin",
+      "icon_key": "leonidax",
       "source": "https://github.com/a0yark/LeonidaX/releases"
     },
     {
       "id": "openleonida-menu",
       "name": "【插件】OpenLeonidaMenu v0.8.1（GTA VI 官方开源作弊菜单·自带简体中文）",
       "filename": "OpenLeonidaMenu-v0.8.1-f03d22a82.elf",
-      "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.1-menu/OpenLeonidaMenu-v0.8.1-f03d22a82.elf",
+      "url": "https://github.com/jamesst20/OpenLeonidaMenu/releases/download/v0.8.3-menu/OpenLeonidaMenu-v0.8.3-08654e2.elf",
       "description": "Leonida Menu 官方开源重制版完整菜单：v0.8.0 起内置简体中文（跟随游戏语言自动切换，含 CJK 字形集），单 ELF 发送即用、免 ps5debug。v0.8.1 新增：手动换挡（十字键左右）、转速表+氮气仪表多款样式、车库收纳特殊载具、队友同行/God mode、任务角色扮演。菜单内含版本更新提示。需 kstuff（没有会提示 This copy of the game needs kstuff）。数据目录 /data/openleonida。替代原 zh1 社区汉化版（官方已自带中文）。",
-      "version": "v0.8.1-menu",
-      "last_update": "2026-12-31",
+      "version": "v0.8.3-menu",
+      "last_update": "2027-01-01",
       "category": "Plugin · 插件/优化",
-      "checksum": "8162cce0c0c7d6e8f9bb1ab5b58c80441ddc3098c2b109f1feacadf328d121b1",
+      "checksum": "15c590a9d68d272b67d9a3426bdfc4d0360528b38923fbab776f63fdf2f26e8e",
       "author": "jamesst20（官方开源）",
-      "icon_key": "plugin",
+      "icon_key": "openleonida-menu",
       "source": "https://github.com/jamesst20/OpenLeonidaMenu/releases"
     },
     {
@@ -321,7 +321,7 @@
       "category": "Plugin · 插件/优化",
       "checksum": "f752dc4d01e60b8da13091aab78d30e7d3af8336c4d7f0063ff5b556d5406dc6",
       "author": "deFIATer",
-      "icon_key": "plugin",
+      "icon_key": "gta6-web-trainer",
       "source": "https://github.com/deFIATer/GTA6-PS5-Web-Trainer/releases"
     },
     {
@@ -335,7 +335,7 @@
       "category": "Plugin · 插件/优化",
       "checksum": "9001f4402e35def0c0e536438431f872aa266fd5d39f7b8ff10d7ca0126922cb",
       "author": "sunnyqeen",
-      "icon_key": "plugin",
+      "icon_key": "autokstuff",
       "source": "https://github.com/sunnyqeen/autokstuff/releases"
     },
     {
@@ -349,7 +349,7 @@
       "category": "中文 · 汉化/本地化",
       "checksum": "21a76d605cc8637b4d7f12e4cbccd3b1e5a0edbdc3e10be0579819d6f5fdc19d",
       "author": "owendswang",
-      "icon_key": "cn",
+      "icon_key": "syslang-zh-hans",
       "source": "https://github.com/owendswang/ps5-syslang/releases"
     },
     {
@@ -363,7 +363,7 @@
       "category": "中文 · 汉化/本地化",
       "checksum": "844f4f912113a02e6c3dba4f7573c324aaa8b8ebf27fefdda33de8c44f995d94",
       "author": "Rainy-sunrise（基于 owendswang v0.4）",
-      "icon_key": "cn",
+      "icon_key": "syslang-1400-rainy",
       "source": "https://github.com/Rainy-sunrise/PS5-14.00-SysLang"
     },
     {
@@ -377,7 +377,7 @@
       "category": "中文 · 汉化/本地化",
       "checksum": "c1f6cbbb0d38036cb86cb3e76c82e7bdf47d9cb108df84aca08d91b30db4712c",
       "author": "owendswang",
-      "icon_key": "cn",
+      "icon_key": "web-file-mgr",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases"
     },
     {
@@ -391,7 +391,7 @@
       "category": "中文 · 汉化/本地化",
       "checksum": "d9ed8bfba5d674cb23ccbf51ac5c68248bc4e8439093ab68c33544b31115d03e",
       "author": "owendswang",
-      "icon_key": "cn",
+      "icon_key": "wfm-7zip-helper",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases"
     }
   ]
