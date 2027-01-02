@@ -256,6 +256,17 @@
       "source": "https://github.com/eymenhuda/elnino-autoloader/releases"
     },
     {
+      "id": "webkit-autoloader",
+      "name": "WebKit-Autoloader-Installer v0.9.1（≤13.60 主屏自动越狱）",
+      "kind": "upstream",
+      "repo": "itsPLK/ps5-webkit-autoloader",
+      "variant_of": "",
+      "version": "v0.9.1",
+      "firmware": "3.00–13.60（13.6 以下）",
+      "upstream_url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1/webkit-autoloader-installer_v0.9.1.elf",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases"
+    },
+    {
       "id": "shadowmountplus",
       "name": "ShadowMountPlus 1.7beta14a（自动挂载/安装）",
       "kind": "upstream",

@@ -1,6 +1,6 @@
 {
   "name": "PS5 插件源 · 公网聚合索引 (hongjing898)",
-  "generated_at": "2027-01-02 18:18:12",
+  "generated_at": "2027-01-02 18:23:54",
   "repo_json": "https://hongjing898.github.io/ps5-plugins/repo.json",
   "categories": [
     {
@@ -290,6 +290,29 @@
       "upstream_url": "https://github.com/itsPLK/ps5-payload-manager/releases/download/v0.6.7/pldmgr_v0.6.7.elf",
       "details_url": "https://raw.githubusercontent.com/itsPLK/ps5-payload-manager/main/CUSTOM_REPOSITORIES.md",
       "repo_url": "https://github.com/itsPLK/ps5-payload-manager"
+    },
+    {
+      "id": "webkit-autoloader",
+      "name": "【加载器】WebKit-Autoloader-Installer v0.9.1（≤13.60 主屏自动越狱）",
+      "filename": "WebKit-Autoloader-Installer_v0.9.1.elf",
+      "url": "http://192.168.1.3:8080/files/WebKit-Autoloader-Installer_v0.9.1.elf",
+      "description": "13.6 以下固件专用的主屏 WebKit 自动加载器安装器：已越狱时加载本 ELF 一次即可把「WebKit Autoloader」装到主屏，之后离线运行、无需第三方 DNS/PC，自动跑 WebKit 漏洞并按 Payload Manager 或 autoload.txt 送 payload。官方 README 标 3.00–13.60（itsPLK 镜像目录标 7.00–13.60）；14.00–14.42 请改用上面的 ElNino Autoloader，两者不通用。",
+      "version": "v0.9.1",
+      "last_update": "2026-12-29",
+      "category": "Loader · 加载器/管理器",
+      "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
+      "author": "itsPLK",
+      "icon_key": "webkit-autoloader",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
+      "firmware": "3.00–13.60（13.6 以下）",
+      "kind": "upstream",
+      "upstream_repo": "itsPLK/ps5-webkit-autoloader",
+      "variant_of": "",
+      "size": 1819904,
+      "size_human": "1.74 MB",
+      "upstream_url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1/webkit-autoloader-installer_v0.9.1.elf",
+      "details_url": "https://raw.githubusercontent.com/itsPLK/ps5-webkit-autoloader/main/README.md",
+      "repo_url": "https://github.com/itsPLK/ps5-webkit-autoloader"
     },
     {
       "id": "ftpsrv",

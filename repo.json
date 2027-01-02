@@ -101,6 +101,20 @@
       "source": "https://github.com/eymenhuda/elnino-autoloader/releases"
     },
     {
+      "id": "webkit-autoloader",
+      "name": "【加载器】WebKit-Autoloader-Installer v0.9.1（≤13.60 主屏自动越狱）",
+      "filename": "WebKit-Autoloader-Installer_v0.9.1.elf",
+      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.1/webkit-autoloader-installer_v0.9.1.elf",
+      "description": "13.6 以下固件专用的主屏 WebKit 自动加载器安装器：已越狱时加载本 ELF 一次即可把「WebKit Autoloader」装到主屏，之后离线运行、无需第三方 DNS/PC，自动跑 WebKit 漏洞并按 Payload Manager 或 autoload.txt 送 payload。官方 README 标 3.00–13.60（itsPLK 镜像目录标 7.00–13.60）；14.00–14.42 请改用上面的 ElNino Autoloader，两者不通用。",
+      "version": "v0.9.1",
+      "last_update": "2026-12-29",
+      "category": "Loader · 加载器/管理器",
+      "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
+      "author": "itsPLK",
+      "icon_key": "webkit-autoloader",
+      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases"
+    },
+    {
       "id": "shadowmountplus",
       "name": "【挂载】ShadowMountPlus 1.7beta14a（自动挂载/安装）",
       "filename": "shadowmountplus.elf",
